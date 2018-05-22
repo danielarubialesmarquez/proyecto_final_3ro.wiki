@@ -1,0 +1,1 @@
+Glosario del proyecto
